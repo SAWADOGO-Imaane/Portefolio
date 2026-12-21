@@ -383,4 +383,4 @@ window.addEventListener('load', createParticles);
 // ===== Console Message =====
 console.log('%c👋 Bienvenue sur mon portfolio !', 'color: #2563eb; font-size: 20px; font-weight: bold;');
 console.log('%c🚀 Développé avec passion', 'color: #10b981; font-size: 14px;');
-console.log('%c📧 Contactez-moi : votre.email@2ie-edu.org', 'color: #6b7280; font-size: 12px;');
+console.log('%c📧 Contactez-moi : sawadogoimaane@gmail.com', 'color: #6b7280; font-size: 12px;');

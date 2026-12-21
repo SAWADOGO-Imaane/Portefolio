@@ -584,6 +584,15 @@ section {
     transform: scale(1.1);
 }
 
+.project-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #6B7280 0%, #D97DB5 100%);
+    color: white;
+    font-size: 4.5rem;
+}
+
 .project-overlay {
     position: absolute;
     top: 0;
@@ -1258,7 +1267,7 @@ section {
     }
 
     .timeline-item {
-        width: 100%;
+        width: calc(100% - 40px);
         left: 40px !important;
         text-align: left !important;
     }
